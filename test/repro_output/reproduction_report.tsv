@@ -1,0 +1,2 @@
+n_members	n_archived	n_matched	logit_max_abs_diff	logit_mean_abs_diff	conf_max_abs_diff	pearson_logit	spearman_logit	rank_exact_match_frac	rank_max_abs_diff	top10_jaccard	top50_jaccard	top100_jaccard	verdict
+80	8793	8793	1.4210854715202004e-14	7.784784172600973e-16	1.1102230246251565e-16	0.9999999999999999	1.0	1.0	0	1.0	1.0	1.0	reproduced

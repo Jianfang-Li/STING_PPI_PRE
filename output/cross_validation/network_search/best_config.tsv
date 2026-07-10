@@ -1,0 +1,2 @@
+network_name	display_name	hidden_sizes	use_batchnorm	dropout	pos_weight_cap	lr	weight_decay	n_params	cv_auprc_mean	cv_auprc_std	cv_auroc_mean	cv_auroc_std	overall_oof_auprc	n_folds	selected
+bn_1024_512_128_highreg	BN MLP 640-1024-512-128-1 + dropout=0.4,weight_decay=1e-3	[1024, 512, 128]	True	0.4	5.0	0.001	0.001	1251329	0.8942244743184011	0.06546497730136035	0.9502868836959746	0.043098857439400236	0.8656443259742264	5	True

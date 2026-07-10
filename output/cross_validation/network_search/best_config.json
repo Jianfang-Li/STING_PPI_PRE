@@ -1,0 +1,18 @@
+{
+  "network_name": "bn_1024_512_128_highreg",
+  "display_name": "BN MLP 640-1024-512-128-1 + dropout=0.4,weight_decay=1e-3",
+  "hidden_sizes": "[1024, 512, 128]",
+  "use_batchnorm": true,
+  "dropout": 0.4,
+  "pos_weight_cap": 5.0,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "n_params": 1251329,
+  "cv_auprc_mean": 0.8942244743184011,
+  "cv_auprc_std": 0.06546497730136035,
+  "cv_auroc_mean": 0.9502868836959746,
+  "cv_auroc_std": 0.043098857439400236,
+  "overall_oof_auprc": 0.8656443259742264,
+  "n_folds": 5,
+  "selected": true
+}

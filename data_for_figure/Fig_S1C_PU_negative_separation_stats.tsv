@@ -1,0 +1,7 @@
+comparison	auroc
+positive_vs_reliable_negative	0.9993096965602326
+positive_vs_unlabeled	0.9797168809984023
+unlabeled_vs_reliable_negative	0.8444915452714413
+frac_RN_below_min_positive	0.9930675909878682
+frac_RN_below_median_positive	1.0
+median_logit_gap_pos_minus_RN	70.28437624052167

@@ -1,0 +1,13 @@
+{
+  "config": "ablation_A_k50",
+  "n_seeds": 50,
+  "hidden_sizes": [
+    1024,
+    512,
+    128
+  ],
+  "cv_auprc_mean": 0.8303104795699177,
+  "cv_auprc_std": 0.10655058420990374,
+  "cv_auroc_mean": 0.906615582588558,
+  "overall_oof_auprc": 0.7915542405757652
+}

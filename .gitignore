@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Large binary artifacts (model weights, embeddings, cached fold data) are
+# NOT tracked to keep the repo lightweight. Regenerate them by running the
+# pipeline, or distribute them via a data release (Zenodo / figshare) —
+# see output/README.md.
+*.pt
+*.pkl
+*.npy
+*.npz
+*.ckpt
+
+# Generated figures (regenerate with src/figures/generate_figures.py)
+output/figures/
+
+# Transient scratch
+output/**/mmseqs_tmp*/
+*.log

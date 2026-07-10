@@ -1,0 +1,13 @@
+{
+  "config": "main_method_esm2_k50",
+  "n_seeds": 50,
+  "hidden_sizes": [
+    1024,
+    512,
+    128
+  ],
+  "cv_auprc_mean": 0.8842595662151185,
+  "cv_auprc_std": 0.0568043222630137,
+  "cv_auroc_mean": 0.953897861887923,
+  "overall_oof_auprc": 0.8660501583650049
+}

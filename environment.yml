@@ -1,0 +1,18 @@
+name: sting-punet
+channels:
+  - pytorch
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.7
+  - pytorch=1.12.1
+  - cudatoolkit=10.2          # match to your GPU/driver; omit for CPU-only
+  - numpy=1.21.2
+  - pandas=1.3.5
+  - scikit-learn=1.0.2
+  - scipy=1.7.1
+  - matplotlib=3.5.3
+  # MMseqs2: external tool needed only to rebuild fold caches / mine reliable
+  # negatives from scratch (running off the shipped caches does not need it).
+  - mmseqs2                    # from bioconda; comment out if installed separately

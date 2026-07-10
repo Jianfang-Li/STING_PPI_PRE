@@ -1,0 +1,2 @@
+n_candidates	n_deployment_members	oof_prevalence	precision_at_10	precision_at_20	precision_at_50	precision_at_100
+8793	80	0.0290497291974396	1.0	1.0	0.94	0.51

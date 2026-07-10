@@ -1,0 +1,15 @@
+{
+  "ablation": "B",
+  "config": "ablation_B_esm2_k50",
+  "description": "Naive binary (ESM-2 640-dim), random negative sampling, no PU",
+  "hidden_sizes": [
+    1024,
+    512,
+    128
+  ],
+  "n_seeds": 50,
+  "cv_auprc_mean": 0.8307449957689302,
+  "cv_auprc_std": 0.04274623610349586,
+  "cv_auroc_mean": 0.9622029097122468,
+  "overall_oof_auprc": 0.4012352694603184
+}
